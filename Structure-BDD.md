@@ -9,7 +9,9 @@
     "music": {
         "id": [id],
         "name": [string],
-        "duration": [ms]
+        "duration": [ms],
+        "bpm": [number],
+        "start_offset": [ms]
     },
     "sequence": [
         {
