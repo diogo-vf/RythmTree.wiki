@@ -10,6 +10,7 @@
         "id": [id],
         "name": [string],
         "duration": [ms],
+        "src": [string],
         "bpm": [number],
         "start_offset": [ms]
     },
@@ -18,6 +19,9 @@
             "time": [ms], 
             "key": [key_code],
             "duration": [ms]
+        },
+        {
+            ...
         }
     ],
     "textures": {
