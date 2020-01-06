@@ -1,4 +1,4 @@
-# Jeu de Rythme
+# 🎶 Rythm tree 🎶
 
 ## Concept
 
@@ -42,3 +42,15 @@ A la fin de la musique, nous affichons au-dessus de chaque branche le rang du jo
 
 On regarde le jeu d'un joueur pour une certaine musique à l'aide des touches sauvegardées.
 
+## Technologies
+
+ - Base de données :
+    - Redis
+
+ - Back-end :
+    - Ruby (API)
+ 
+ - Front-end
+    - JavaScript
+    - HTML
+    - CSS
