@@ -6,24 +6,15 @@
     "id": [id],
     "name": [string],
     "difficulty": [string],
+    "hardcore": [boolean],
     "music": {
         "id": [id],
         "name": [string],
         "duration": [ms],
-        "src": [string],
-        "bpm": [number],
-        "start_offset": [ms]
     },
-    "sequence": [
-        {
-            "time": [ms], 
-            "key": [key_code],
-            "duration": [ms]
-        },
-        {
-            ...
-        }
-    ],
+    "sequence": {
+        "id": [id]
+    },
     "textures": {
         "tree": [string], 
         "platform": [string]
@@ -31,10 +22,41 @@
     "creator": {
         "id": [id],
         "name": [string]
-    },
-    "hardcore": [boolean]
+    }
 }
 ```
+
+## Sequences
+```JSON
+{
+    "id": [id],
+    "sequence": [
+        {
+            "time": [ms], 
+            "key": [key_code],
+            "duration": [ms]
+        }
+    ],
+    "player": {
+        "id": [id],
+        "name": [string],
+        "character": [string],
+    }
+}
+```
+
+## Music
+```JSON
+{
+    "id": [id],
+    "name": [string],
+    "duration": [ms],
+    "src": [string],
+    "bpm": [number],
+    "start_offset": [ms]
+}
+```
+
 ## Replay
 ```json
 {
@@ -42,6 +64,7 @@
         "id": [id],
         "name": [string],
         "difficulty": [string],
+        "hardcore": [boolean],
         "music": {
             "id": [id],
             "name": [string],
@@ -52,25 +75,23 @@
             "name": [string]
         },
     },
-    "players":{
-        "idJoueur1":{
+    "sequences": [
+        {
             "id": [id],
-            "name": [string],
-            "character": [string],
-            "sequence": [
-                {
-                    "time": [ms],
-                    "key": [keyCode],
-                    "duration": [ms]
-                },
-                {
-                    ...
-                }
-            ]
-        },
-        "idJoueur2":{
-            ...
+            "player": {
+                "id": [id],
+                "name": [string],
+                "character": [string],
+            }
+        },        
+        {
+            "id": [id],
+            "player": {
+                "id": [id],
+                "name": [string],
+                "character": [string],
+            }
         }
-    }
+    ]
 }
 ```
