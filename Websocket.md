@@ -1,4 +1,5 @@
-# Websocket actions examples
+# WebSocket
+## Action examples
 actions from client (request)
 ```javascript
 //example of a "post" type request to create a level
