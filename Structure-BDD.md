@@ -1,5 +1,7 @@
 # MCD Rythm Tree
 
+`les id sont ceux générés par mongoDB`
+
 ## Level
 ```json
 {
@@ -26,11 +28,23 @@
 }
 ```
 
-## Sequences
+## Music
 ```JSON
 {
     "id": [id],
-    "sequence": [
+    "name": [string],
+    "duration": [ms],
+    "src": [string],
+    "bpm": [number],
+    "start_offset": [ms]
+}
+```
+
+## Sequence
+```JSON
+{
+    "id": [id],
+    "sequence_array": [
         {
             "time": [ms], 
             "key": [key_code],
@@ -44,19 +58,6 @@
     }
 }
 ```
-
-## Music
-```JSON
-{
-    "id": [id],
-    "name": [string],
-    "duration": [ms],
-    "src": [string],
-    "bpm": [number],
-    "start_offset": [ms]
-}
-```
-
 ## Replay
 ```json
 {
@@ -93,5 +94,14 @@
             }
         }
     ]
+}
+```
+
+## Player
+```json
+{
+    "id": [id],
+    "name": [string],
+    "character": [string]
 }
 ```
