@@ -1,12 +1,23 @@
 # MCD Rythm Tree
 
-## Level
+`id is an BSON's object of mongoDB`
+
+## Players
+```json
+{
+    "id": [id],
+    "name": [string],
+    "character": [string],
+}
+```
+
+## Levels
 ```json
 {
     "id": [id],
     "name": [string],
     "difficulty": [string],
-    "hardcore": [boolean],
+    "hardcore": [Integer], // 0 or 1
     "music": {
         "id": [id],
         "name": [string],
@@ -26,26 +37,7 @@
 }
 ```
 
-## Sequences
-```JSON
-{
-    "id": [id],
-    "sequence": [
-        {
-            "time": [ms], 
-            "key": [key_code],
-            "duration": [ms]
-        }
-    ],
-    "player": {
-        "id": [id],
-        "name": [string],
-        "character": [string],
-    }
-}
-```
-
-## Music
+## Musics
 ```JSON
 {
     "id": [id],
@@ -57,6 +49,25 @@
 }
 ```
 
+## Sequence
+```JSON
+{
+    "id": [id],
+    "sequences": [
+        {
+            "time": [ms], 
+            "key": [key_code], //String
+            "duration": [ms]
+        }
+    ],
+    "player": {
+        "id": [id],
+        "name": [string],
+        "character": [string],
+    }
+}
+```
+
 ## Replay
 ```json
 {
@@ -64,7 +75,7 @@
         "id": [id],
         "name": [string],
         "difficulty": [string],
-        "hardcore": [boolean],
+        "hardcore": [Integer], // 0 or 1 
         "music": {
             "id": [id],
             "name": [string],
