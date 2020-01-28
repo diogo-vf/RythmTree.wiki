@@ -106,12 +106,3 @@
     ]
 }
 ```
-
-## Player
-```json
-{
-    "id": [id],
-    "name": [string],
-    "character": [string]
-}
-```
