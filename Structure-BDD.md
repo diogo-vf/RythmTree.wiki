@@ -2,7 +2,7 @@
 
 `les id sont ceux générés par mongoDB`
 
-## Level
+## Levels
 ```json
 {
     "id": [id],
@@ -28,7 +28,7 @@
 }
 ```
 
-## Music
+## Musics
 ```JSON
 {
     "id": [id],
