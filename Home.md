@@ -5,4 +5,4 @@
 - [Use API](API.md)
 
 # download presentation
-- [Présentation (pptx)](présentation.pptx)
+- [Présentation (zip)](présentation.zip)
