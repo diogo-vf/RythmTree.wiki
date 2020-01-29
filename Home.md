@@ -6,3 +6,5 @@
 
 # download presentation
 - [Présentation (zip)](présentation.zip)
+- [Presentation](files/présentation.pptx "présentation powerpoint")
+- [Presentation](files/présentation.zip "présentation zip")
